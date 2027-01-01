@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "moses_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "miracle_staff": {
+      "textures": "textures/items/miracle_staff"
+    }
+  }
+}
